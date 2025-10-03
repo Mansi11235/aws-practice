@@ -1,0 +1,6 @@
+{
+    "resource": "/hello",
+    "path": "/hello",
+    "httpMethod": "GET",
+    "body": "{\"title\": \"foo\", \"userId\": 1, \"completed\": false}"
+}

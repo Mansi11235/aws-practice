@@ -1,0 +1,5 @@
+pytest
+boto3
+requests
+testing.posgresql
+pyscopg2-binary

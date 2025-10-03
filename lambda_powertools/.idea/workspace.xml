@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6cbc5a6c-8cc9-4713-a02c-c004968aca6d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../sam-app/input.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Consultadd_tests/test_2648/weather_application/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Consultants/Aaditi/lambda_practice/Usr_input.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Consultants/Rahul/easi_to_eoin/cmdb_eon_map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../celery_practice/beat_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../flaskApplications2/resource_subclass_demo/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../swagger_auto/flask_apifairy_demo/schemas.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../flaskApplications2/grocery_store/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../flaskApplications2/grocery_store/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../flaskApplications2/grocery_store/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../flaskApplications2/grocery_store/templates/home.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="2hiOWYDO36fPnwDTDnABFOMStde" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/mansi22/Documents/AwsPractice/lambda_powertools"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="lambda_handler" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="lambda_powertools" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lambda_handler.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6cbc5a6c-8cc9-4713-a02c-c004968aca6d" name="Changes" comment="" />
+      <created>1718073463338</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1718073463338</updated>
+    </task>
+    <servers />
+  </component>
+</project>
